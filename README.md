@@ -68,11 +68,6 @@ their deltas negated; everything else passes through untouched.
 - **Smooth-scrolling mice** (Apple Magic Mouse, Logitech free-spin wheels in
   smooth mode) send continuous, trackpad-like events, so they'd be left natural.
   `scrollflip` is meant for regular notched-wheel mice.
-- `test/` contains the harness used to verify it: `probe.swift` speaks gesture
-  prompts (mouse, trackpad, mouse off, reconnect) and grades the final scroll
-  direction apps receive; `latency.swift` measures added delay with synthetic
-  events. Both need Input Monitoring (and `latency` Accessibility) for your terminal.
-  On a Bluetooth wheel mouse + built-in trackpad, scrollflip passed 5/5 phases.
 - Same idea as [Scroll Reverser](https://github.com/pilotmoon/Scroll-Reverser)
   and [LinearMouse](https://github.com/linearmouse/linearmouse), minus the UI.
 
